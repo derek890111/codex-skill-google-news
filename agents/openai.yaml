@@ -1,0 +1,7 @@
+interface:
+  display_name: "Google News Negative Watch"
+  short_description: "Build clean Google News negative-news tables with custom date ranges"
+  default_prompt: "Use $skill-google-news #zh-tw to collect, deduplicate, and format a Google News negative-news table for my chosen date range and keywords."
+
+policy:
+  allow_implicit_invocation: true
